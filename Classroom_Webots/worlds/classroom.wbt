@@ -1,0 +1,104 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/RectangleArena.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/gctronic/e-puck/protos/E-puck.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.249514417716393 -0.5358350347035913 0.8066122804271273 5.236066845332049
+  position -0.025625378113516117 1.7854649789403667 0.5664286156055505
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+RectangleArena {
+  floorSize 3 3
+  wallHeight 0.15
+}
+E-puck {
+  hidden position_0_0 217.05946073150903
+  hidden position_0_1 220.13359111508873
+  hidden linearVelocity_0 9.394528773421259e-09 5.44358243545886e-07 -7.770828870041184e-05
+  hidden angularVelocity_0 -3.475419470210131e-05 6.95406218900077e-06 2.118102856929417
+  hidden rotation_1 0 1 0 3.431160287403094
+  hidden linearVelocity_1 -0.009078148039162976 -0.05468379903811775 8.339657424989433e-05
+  hidden angularVelocity_1 2.9626312299979194 -0.48050396416269237 2.156066620103366
+  hidden rotation_2 0 -1 0 6.061079943376379
+  hidden linearVelocity_2 0.009078353727905766 0.054685190351223774 8.340077218931258e-05
+  hidden angularVelocity_2 -2.962700757233039 0.48051777761437336 2.1560667816129246
+  translation 0.5385905576815684 1.4390208578466894 -0.00010824792890386063
+  rotation 2.2900626467675306e-06 -2.547366622147822e-06 0.9999999999941332 1.4474370795173537
+  controller "classroom_mapper"
+}
+Solid {
+  translation -0.65 0.45 0.08
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.45 0.28 0.14
+        roughness 1
+      }
+      geometry Box {
+        size 0.45 0.3 0.16
+      }
+    }
+  ]
+  boundingObject Box {
+    size 0.45 0.3 0.16
+  }
+}
+Solid {
+  translation 0.65 0.45 0.08
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.45 0.28 0.14
+        roughness 1
+      }
+      geometry Box {
+        size 0.45 0.3 0.16
+      }
+    }
+  ]
+  boundingObject Box {
+    size 0.45 0.3 0.16
+  }
+}
+Solid {
+  translation -0.65 -0.25 0.08
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.45 0.28 0.14
+        roughness 1
+      }
+      geometry Box {
+        size 0.45 0.3 0.16
+      }
+    }
+  ]
+  boundingObject Box {
+    size 0.45 0.3 0.16
+  }
+}
+Solid {
+  translation 0.65 -0.25 0.08
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.45 0.28 0.14
+        roughness 1
+      }
+      geometry Box {
+        size 0.45 0.3 0.16
+      }
+    }
+  ]
+  boundingObject Box {
+    size 0.45 0.3 0.16
+  }
+}

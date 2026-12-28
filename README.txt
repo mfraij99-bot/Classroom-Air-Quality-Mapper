@@ -1,0 +1,2 @@
+DA480 Group 3 - M3
+Open M3_Report.pdf first. Physical_Robot/main.py is the supplied code unchanged. Webots: open Classroom_Webots/worlds/classroom.wbt in R2025a. Controller updated to match latest chat; archived CSV has 3 rows and will be overwritten on rerun. Videos are original. Analysis/session_summary.csv uses inferred session boundaries, not verified trial IDs. GitHub commits, individual statements and longer simulation video remain outstanding.

@@ -1,0 +1,4 @@
+point_id,time_s,simulated_mq2_relative,simulated_temperature_c,simulated_humidity_pct,simulated_wifi_dbm
+1,5.02,117,22.4,46,-45
+2,13.02,134,22.8,47,-48
+3,21.02,151,23.2,48,-51
